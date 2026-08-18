@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Astro and build output
+.astro/
+dist/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local caches
+*.log
+.cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

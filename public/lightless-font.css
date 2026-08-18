@@ -1,0 +1,24 @@
+@font-face {
+  font-family: GeoSansLight-ec397745d28db222;
+  src: url("/_astro/fonts/27670af5dca71679.ttf") format("truetype");
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GeoSansLight-ec397745d28db222 fallback: Arial";
+  src: local("Arial");
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+  size-adjust: 86.3614%;
+  ascent-override: 104.5605%;
+  descent-override: 23.1585%;
+  line-gap-override: 9.6108%;
+}
+
+:root {
+  --font-geosans: GeoSansLight-ec397745d28db222,
+    "GeoSansLight-ec397745d28db222 fallback: Arial", sans-serif;
+}
